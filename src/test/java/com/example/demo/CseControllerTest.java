@@ -11,8 +11,8 @@ class CseControllerTest {
 	CseController c;
 	@Test
 	void test() {
-		int result = c.addCSE(2, 3);
-		assertEquals(5, result);
+		int result = c.addCSE(10,10);
+		assertEquals(20, result);
 	}
 	@Test
 	void test1() {
